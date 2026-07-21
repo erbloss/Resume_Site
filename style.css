@@ -61,9 +61,6 @@ body {
   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
-section {
-  max-height: 80vh;
-}
 
 h1 {
   font-size: 50px;
@@ -179,7 +176,6 @@ button {
 
 .project-row {
   display: flex;
-  flex-wrap: wrap;
   justify-content: center;
   text-align: center;
 }
@@ -201,15 +197,15 @@ button {
 .project-col {
   justify-content: center;
   align-items: center;
+}
 
-  img {
-    width: 100%;
-    border-bottom: #813454 solid 3px;
-  }
+.project-col img {
+  width: 100%;
+  border-bottom: 3px solid #813454;
+}
 
-  img:hover {
-    filter: opacity(80%);
-  }
+.project-col img:hover {
+  filter: opacity(80%);
 }
 
 /* Cards */
