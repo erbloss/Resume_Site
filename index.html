@@ -4,440 +4,427 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Elizabeth Ryan Bloss</title>
+    <title>Elizabeth Ryan Bloss | Full-Stack Web Developer</title>
+    <meta name="description"
+        content="Portfolio of Elizabeth Ryan Bloss, a full-stack web developer with a B.S. in Computer Science and a background in psychology, building accessible, user-focused web apps.">
+
+    <!-- Link previews (LinkedIn, Slack, etc.) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Elizabeth Ryan Bloss | Full-Stack Web Developer">
+    <meta property="og:description"
+        content="Accessible, user-focused web apps built with React, JavaScript, and Supabase.">
+    <meta property="og:url" content="https://erbloss.github.io/Resume_Site/">
+    <meta property="og:image" content="https://erbloss.github.io/Resume_Site/images/og-preview.jpg">
+    <meta name="twitter:card" content="summary">
+
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml">
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 
-    <link rel="stylesheet" href="./style.css">
-
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Petit+Formal+Script&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Petit+Formal+Script&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="./style.css">
 </head>
 
 <body>
-    <!-- INTRO: hero section w/ background info -->
-    <section id="title" class="gradient-background">
-        <div class="container intro-container col-xxl-8 px-4 py-5">
-            <div class="row  intro-row flex-lg-row-reverse g-5 py-5">
-                <div class="col-10 col-sm-12 col-lg-6">
-                    <img src="./images/Headshot_2025.jpg" class="d-block mx-lg-auto img-fluid profile-img"
-                        alt="profile picture" loading="lazy">
-                </div>
-                <div class="col-lg-6">
-                    <h1 class="fw-bold lh-1 mb-3">
-                        Hi! I'm Elizabeth Ryan</h1>
-                    <p class="lead">
-                        Welcome to my website. I'm an aspiring web developer and recent computer science
-                        graduate. Let me show you how my passion for design and user experience, facilitated by an
-                        educational background in software engineering, has prepared me for a successful career in full
-                        stack development. </p>
-                </div>
+    <!-- Icon sprite: each icon is defined once and reused with <use href="#id"> -->
+    <svg xmlns="http://www.w3.org/2000/svg" class="d-none">
+        <symbol id="i-github" viewBox="0 0 16 16">
+            <path
+                d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8" />
+        </symbol>
+        <symbol id="i-linkedin" viewBox="0 0 16 16">
+            <path
+                d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z" />
+        </symbol>
+        <symbol id="i-envelope" viewBox="0 0 16 16">
+            <path
+                d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414zM0 4.697v7.104l5.803-3.558zM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586zm3.436-.586L16 11.801V4.697z" />
+        </symbol>
+        <symbol id="i-file" viewBox="0 0 16 16">
+            <path
+                d="M5 4a.5.5 0 0 0 0 1h6a.5.5 0 0 0 0-1zm-.5 2.5A.5.5 0 0 1 5 6h6a.5.5 0 0 1 0 1H5a.5.5 0 0 1-.5-.5M5 8a.5.5 0 0 0 0 1h6a.5.5 0 0 0 0-1zm0 2a.5.5 0 0 0 0 1h3a.5.5 0 0 0 0-1z" />
+            <path
+                d="M2 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2zm10-1H4a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1" />
+        </symbol>
+        <symbol id="i-external" viewBox="0 0 16 16">
+            <path fill-rule="evenodd"
+                d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5" />
+            <path fill-rule="evenodd"
+                d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0z" />
+        </symbol>
+        <symbol id="i-code" viewBox="0 0 16 16">
+            <path
+                d="M10.478 1.647a.5.5 0 1 0-.956-.294l-4 13a.5.5 0 0 0 .956.294zM4.854 4.146a.5.5 0 0 1 0 .708L1.707 8l3.147 3.146a.5.5 0 0 1-.708.708l-3.5-3.5a.5.5 0 0 1 0-.708l3.5-3.5a.5.5 0 0 1 .708 0m6.292 0a.5.5 0 0 0 0 .708L14.293 8l-3.147 3.146a.5.5 0 0 0 .708.708l3.5-3.5a.5.5 0 0 0 0-.708l-3.5-3.5a.5.5 0 0 0-.708 0" />
+        </symbol>
+    </svg>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- NAV -->
+    <nav class="navbar navbar-expand-md sticky-top site-nav" aria-label="Main navigation">
+        <div class="container">
+            <a class="navbar-brand" href="#top">Elizabeth Ryan Bloss</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navLinks"
+                aria-controls="navLinks" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navLinks">
+                <ul class="navbar-nav ms-auto align-items-md-center gap-md-2">
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#qualifications">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item">
+                        <a class="btn btn-brand btn-sm ms-md-2" href="./assets/Resume_ElizabethBloss.pdf"
+                            target="_blank" rel="noopener">Résumé</a>
+                    </li>
+                </ul>
             </div>
         </div>
-    </section>
+    </nav>
 
-    <!-- Qualifications: education, cerctificates, professional links (github, linkedin, resume pdf)-->
-    <section id="qualifications" class="qualifications-section">
-        <div class="container px-4 py-5  mt-5" id="featured-3">
-            <h2 class="pb-2">
-                <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor"
-                    class="bi bi-file-text" viewBox="0 0 16 16">
-                    <path
-                        d="M5 4a.5.5 0 0 0 0 1h6a.5.5 0 0 0 0-1zm-.5 2.5A.5.5 0 0 1 5 6h6a.5.5 0 0 1 0 1H5a.5.5 0 0 1-.5-.5M5 8a.5.5 0 0 0 0 1h6a.5.5 0 0 0 0-1zm0 2a.5.5 0 0 0 0 1h3a.5.5 0 0 0 0-1z" />
-                    <path
-                        d="M2 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2zm10-1H4a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1" />
-                </svg><strong> Qualifications</strong>
-            </h2>
-            <div id="myCarousel" class="carousel slide" data-bs-ride="carousel">
-
-                <!-- previous button -->
-                <button class="carousel-control-prev" type="button" data-bs-target="#myCarousel" data-bs-slide="prev">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="40" fill="#146c43" class="bi bi-chevron-double-left"
-                        viewBox="0 0 16 16">
-                        <path fill-rule="evenodd"
-                            d="M8.354 1.646a.5.5 0 0 1 0 .708L2.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0" />
-                        <path fill-rule="evenodd"
-                            d="M12.354 1.646a.5.5 0 0 1 0 .708L6.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0" />
-                    </svg>
-                    <span class="visually-hidden">Previous</span>
-                </button>
-
-                <!-- next button -->
-                <button class="carousel-control-next ms-auto" type="button" data-bs-target="#myCarousel"
-                    data-bs-slide="next">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="40" fill="#146c43" class="bi bi-chevron-double-right"
-                        viewBox="0 0 16 16">
-                        <path fill-rule="evenodd"
-                            d="M3.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L9.293 8 3.646 2.354a.5.5 0 0 1 0-.708" />
-                        <path fill-rule="evenodd"
-                            d="M7.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L13.293 8 7.646 2.354a.5.5 0 0 1 0-.708" />
-                    </svg>
-                    <span class="visually-hidden">Next</span>
-                </button>
-
-                <!-- resume download button and indicators -->
-                <div class="carousel-controls">
-                    <div class="resume-btn">
-                        <a href="./assets/Resume_ElizabethBloss.pdf" download
-                            class="btn btn-success d-inline-flex align-items-center gap-2">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="20" fill="#fff" class="bi bi-download"
-                                viewBox="0 0 16 16">
-                                <path
-                                    d="M.5 9.9a.5.5 0 0 1 .5.5v2.6A1.5 1.5 0 0 0 2.5 14.5h11a1.5 1.5 0 0 0 1.5-1.5v-2.6a.5.5 0 0 1 1 0v2.6A2.5 2.5 0 0 1 13.5 15.5h-11A2.5 2.5 0 0 1 0 13v-2.6a.5.5 0 0 1 .5-.5" />
-                                <path
-                                    d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708z" />
-                            </svg> Download Resumé
-                        </a>
+    <main id="main">
+        <!-- HERO -->
+        <header id="top" class="hero gradient-background">
+            <div class="container py-5">
+                <div class="row align-items-center flex-lg-row-reverse gx-4 gy-5 py-lg-5">
+                    <div class="col-lg-5 text-center">
+                        <img src="./images/headshot.webp" class="profile-img"
+                            alt="Elizabeth Ryan Bloss smiling in front of a flowering hydrangea" width="700" height="561"
+                            fetchpriority="high">
                     </div>
-
-                    <div class="carousel-indicators">
-                        <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="0" class="active"
-                            aria-label="Slide 1" aria-current="true" fill="#e6e6e6"></button>
-
-                        <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="1" aria-label="Slide 2"
-                            class=""></button>
-
-                        <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="2" aria-label="Slide 3"
-                            class=""></button>
-
-                        <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="3" aria-label="Slide 4"
-                            class=""></button>
-                    </div>
-                </div>
-                <!-- inside content of carousel -->
-                <div class="carousel-inner">
-                    <div class="carousel-item active">
-                        <h3><strong>EDUCATION</strong></h3>
-                        <ul>
-                            <li>Bachelor of Science: Computer Science
-                                <p>University of Maryland GC, June 2025</p>
-                                <p>Graduated Summa Cum Laude</p>
-                            </li>
-                            <li>Bachelor of Science: Psychology & Sociology
-                                <p>Towson University, May 2011</p>
-                            </li>
-                        </ul>
-                    </div>
-
-                    <div class="carousel-item">
-                        <h3><strong>CERTIFICATES</strong></h3>
-                        <ul>
-                            <li>Complete Full Stack Web Development Bootcamp
-                                <p>Udemy, May 2026</p>
-                            </li>
-                            <li>AI Engineer Core Track: LLM Engineering, RAG, QLoRA, Agents
-                                <p>Udemy, January 2026</p>
-                            </li>
-                        </ul>
-                    </div>
-
-                    <div class="carousel-item">
-                        <div class="row qual-row justify-content-center">
-                            <h3><strong>PROGRAMMING TOOLS</strong></h3>
-
-                            <div class="tool-list col-12 col-md-3">
-                                <h4><strong>Frameworks</strong></h4>
-                                <p>React</p>
-                                <p>Bootstrap</p>
-                                <p>Node.js</p>
-                                <p>Flask</p>
-                            </div>
-
-                            <div class="tool-list col-12 col-md-3">
-                                <h4><strong>Languages</strong></h4>
-                                <p>JavaScript</p>
-                                <p>Python</p>
-                                <p>Java</p>
-                                <p>HTML</p>
-                                <p>CSS</p>
-                                <p>C++</p>
-                            </div>
-
-                            <div class="tool-list col-12 col-md-3">
-                                <h4><strong>Databases</strong></h4>
-                                <p>SQLite</p>
-                                <p>PostgreSQL</p>
-                                <p>Supabase</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="carousel-item">
-                        <div class="container text-center">
-                            <h3><strong>RELEVANT SKILLS</strong></h3>
-
-                            <div class="row qual-row justify-content-center">
-                                <div class="skills col-12 col-md-4 col-sm-3">
-                                    <p>Responsive Design</p>
-                                    <p>Software Development</p>
-                                    <p>LLMs</p>
-                                    <p>Problem-Solving</p>
-                                </div>
-
-                                <div class="skills col-12 col-md-4 col-sm-3">
-                                    <p>Data Structures + Algorithms</p>
-                                    <p>Testing + Debugging</p>
-                                    <p>Agile + CI/CD + Version Control</p>
-                                    <p>RESTful API's</p>
-                                </div>
-                            </div>
+                    <div class="col-lg-7">
+                        <p class="eyebrow">Full-Stack Web Developer</p>
+                        <h1>Elizabeth Ryan Bloss</h1>
+                        <p class="lead">
+                            I build accessible, user-focused web apps with React, JavaScript, and Supabase. A
+                            computer science degree (summa cum laude) taught me how software works; a background in
+                            psychology taught me how people use it.
+                        </p>
+                        <div class="d-flex flex-wrap gap-3 mt-4">
+                            <a class="btn btn-brand btn-lg" href="#projects">View my work</a>
+                            <a class="btn btn-outline-ink btn-lg" href="./assets/Resume_ElizabethBloss.pdf"
+                                target="_blank" rel="noopener">
+                                <svg class="icon" aria-hidden="true"><use href="#i-file" /></svg> Résumé
+                            </a>
+                            <a class="btn btn-outline-ink btn-lg" href="https://github.com/erbloss">
+                                <svg class="icon" aria-hidden="true"><use href="#i-github" /></svg> GitHub
+                            </a>
                         </div>
                     </div>
                 </div>
             </div>
-    </section>
+        </header>
 
-    <!-- PROJECT SHOWCASE: description and links -->
-    <section id="projects" class="project-section">
-        <div class="container px-4 py-3">
-            <!-- Three columns of text -->
-            <div class="row">
-                <h2 class="py-4">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor"
-                        class="bi bi-gear" viewBox="0 0 16 16">
-                        <path
-                            d="M8 4.754a3.246 3.246 0 1 0 0 6.492 3.246 3.246 0 0 0 0-6.492M5.754 8a2.246 2.246 0 1 1 4.492 0 2.246 2.246 0 0 1-4.492 0" />
-                        <path
-                            d="M9.796 1.343c-.527-1.79-3.065-1.79-3.592 0l-.094.319a.873.873 0 0 1-1.255.52l-.292-.16c-1.64-.892-3.433.902-2.54 2.541l.159.292a.873.873 0 0 1-.52 1.255l-.319.094c-1.79.527-1.79 3.065 0 3.592l.319.094a.873.873 0 0 1 .52 1.255l-.16.292c-.892 1.64.901 3.434 2.541 2.54l.292-.159a.873.873 0 0 1 1.255.52l.094.319c.527 1.79 3.065 1.79 3.592 0l.094-.319a.873.873 0 0 1 1.255-.52l.292.16c1.64.893 3.434-.902 2.54-2.541l-.159-.292a.873.873 0 0 1 .52-1.255l.319-.094c1.79-.527 1.79-3.065 0-3.592l-.319-.094a.873.873 0 0 1-.52-1.255l.16-.292c.893-1.64-.902-3.433-2.541-2.54l-.292.159a.873.873 0 0 1-1.255-.52zm-2.633.283c.246-.835 1.428-.835 1.674 0l.094.319a1.873 1.873 0 0 0 2.693 1.115l.291-.16c.764-.415 1.6.42 1.184 1.185l-.159.292a1.873 1.873 0 0 0 1.116 2.692l.318.094c.835.246.835 1.428 0 1.674l-.319.094a1.873 1.873 0 0 0-1.115 2.693l.16.291c.415.764-.42 1.6-1.185 1.184l-.291-.159a1.873 1.873 0 0 0-2.693 1.116l-.094.318c-.246.835-1.428.835-1.674 0l-.094-.319a1.873 1.873 0 0 0-2.692-1.115l-.292.16c-.764.415-1.6-.42-1.184-1.185l.159-.291A1.873 1.873 0 0 0 1.945 8.93l-.319-.094c-.835-.246-.835-1.428 0-1.674l.319-.094A1.873 1.873 0 0 0 3.06 4.377l-.16-.292c-.415-.764.42-1.6 1.185-1.184l.292.159a1.873 1.873 0 0 0 2.692-1.115z" />
-                    </svg>
-                    <strong>Projects </strong>
-                </h2>
+        <!-- PROJECTS -->
+        <section id="projects" class="section section-tint">
+            <div class="container">
+                <h2>Projects</h2>
 
-                <div class="project-row pb-5">
-
-                    <div class="row row-cols-1  row-cols-md-3 g-5 justify-content-center">
-
-                        <!-- Project 1 -->
-                        <div class="col project-col d-flex">
-                            <div class="card">
-                                <a href=https://github.com/erbloss/Snapdragon_Inn_Website>
-                                    <img src="./images/snapdragon_screenshot.png"></a>
-                                <div class="card-body">
-
-                                    <h3>Snapdragon Inn Website</h3>
-
-                                    <p class="card-text">
-                                        Designed and developed a website for an imaginary hotel called the Snapdragon
-                                        Inn. Front end created with HTML, CSS, and Bootstrap.
-                                    </p>
-                                    <p class="card-text">
-                                        My intentions are to
-                                        develop the back end with JavaScript and SQLite to implement a functional
-                                        reservations database for the inn.</p>
-
-                                    <div class="d-flex justify-content-between align-items-center">
-                                        <div class="btn-group">
-                                            <a type="button" class="btn btn-sm btn-outline-dark"
-                                                href=https://github.com/erbloss/Snapdragon_Inn_Website>
-                                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
-                                                    fill="currentColor" class="bi bi-github" viewBox="0 0 16 16">
-                                                    <path
-                                                        d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8" />
-                                                </svg> &nbsp;Visit Repo</a>
-                                        </div>
-                                        <small class="small-text">Completed: 2026</small>
-                                    </div>
+                <!-- Featured project -->
+                <article class="card project-card featured mb-5">
+                    <div class="row g-0">
+                        <div class="col-lg-7">
+                            <a href="https://wildcraft-journal.vercel.app" class="project-img-link">
+                                <img src="./images/wildcraft.webp" width="900" height="517" loading="lazy"
+                                    alt="WildCraft Journal dashboard showing foraging entries with photos, a weather forecast sidebar, and search, filter, and sort controls">
+                            </a>
+                        </div>
+                        <div class="col-lg-5">
+                            <div class="card-body">
+                                <span class="status">Featured · Live &amp; in active development</span>
+                                <h3>WildCraft Journal</h3>
+                                <p>
+                                    A full-stack foraging journal where users log the wild plants and mushrooms they
+                                    find, with photos, location, weather, and notes, and keep a private collection
+                                    of recipes for what they forage.
+                                </p>
+                                <ul class="feature-list">
+                                    <li>Sign-up and login with Supabase Auth, protected routes, and Row Level Security
+                                        so users can only access their own data</li>
+                                    <li>Full CRUD journal entries with photo upload to Supabase Storage and species
+                                        autocomplete</li>
+                                    <li>Live weather lookup by zip code, plus sortable entries and a recipe manager</li>
+                                    <li>Responsive layout, skeleton loaders, and animations that respect reduced-motion
+                                        settings</li>
+                                </ul>
+                                <ul class="tags" aria-label="Tech stack">
+                                    <li>React 19</li>
+                                    <li>Vite</li>
+                                    <li>React Router</li>
+                                    <li>Supabase</li>
+                                    <li>PostgreSQL</li>
+                                    <li>Vercel</li>
+                                </ul>
+                                <div class="project-links">
+                                    <a class="btn btn-sm btn-brand" href="https://wildcraft-journal.vercel.app">
+                                        <svg class="icon" aria-hidden="true"><use href="#i-external" /></svg> Live site
+                                    </a>
+                                    <a class="btn btn-sm btn-outline-dark" href="https://github.com/erbloss/WildCraft_Journal">
+                                        <svg class="icon" aria-hidden="true"><use href="#i-github" /></svg> Code
+                                    </a>
                                 </div>
                             </div>
                         </div>
-
-                        <!-- Project 2 -->
-                        <div class="col project-col d-flex justify-content-center">
-                            <div class="card">
-                                <a href="https://github.com/erbloss/GatherWild-Journal">
-                                    <img src="./images/wildCraft_Screenshot.png">
-                                </a>
-                                <div class="card-body">
-                                    <h3>WildCraft Journal</h3>
-                                    <p class="card-text">
-                                        Developing a digital foraging journal in which authenticated users can log
-                                        species of plants and fungus they have found. The database stores entry
-                                        information including location, an image, weather, notes, and more. The user may
-                                        access their own entries to for viewing/editing purposes. Tech stack includes
-                                        JavaScript, HTML, and Supabase.
-                                    </p>
-                                    <p class="card-text">
-                                        This is currently a work in progress. I have almost completed the foundational
-                                        aspects of backend functionality. My next step is to implement an intuitive
-                                        frontend based on the markups that I have drawn.
-                                    </p>
-                                    <div class="d-flex justify-content-between align-items-center">
-                                        <div class="btn-group">
-                                            <button type="button" class="btn btn-sm btn-outline-dark">
-                                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
-                                                    fill="currentColor" class="bi bi-github" viewBox="0 0 16 16">
-                                                    <path
-                                                        d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8" />
-                                                </svg> &nbsp;Visit Repo</button>
-                                        </div>
-                                        <small class="small-text">Completed: 2026</small>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Project 3 -->
-                        <div class="col project-col d-flex justify-content-center">
-                            <div class="card">
-                                <a href="https://github.com/erbloss/BlogSample"><img
-                                        src="./images/blogSiteScreenshot_home.png"></a>
-                                <div class="card-body">
-
-                                    <h3>Blog Web App</h3>
-
-                                    <p class="card-text">
-                                        Built a simple blog web app for users to create locally stored posts. Tech stack
-                                        includes EJS, JavaScript, CSS, and Node.js.
-                                    </p>
-                                    <p class="card-text">
-                                        There are many improvements I'd like to implement in this project. Primarily,
-                                        user authentication, entry categories via dropdown menu for sorting, and a
-                                        database for fetching and retrieving previous posts.
-                                    </p>
-
-                                    <div class="d-flex justify-content-between align-items-center">
-                                        <div class="btn-group">
-                                            <button type="button" class="btn btn-sm btn-outline-dark">
-                                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
-                                                    fill="currentColor" class="bi bi-github" viewBox="0 0 16 16">
-                                                    <path
-                                                        d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8" />
-                                                </svg> &nbsp;Visit Repo</button>
-                                        </div>
-                                        <small class="small-text">Completed: 2026</small>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
                     </div>
-                </div><!-- /.row -->
+                </article>
+
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                    <!-- Snapdragon Inn -->
+                    <div class="col">
+                        <article class="card project-card h-100">
+                            <a href="https://erbloss.github.io/Snapdragon_Inn_Website/" class="project-img-link">
+                                <img src="./images/snapdragon.webp" width="900" height="783" loading="lazy"
+                                    alt="Snapdragon Inn website home page">
+                            </a>
+                            <div class="card-body">
+                                <h3>Snapdragon Inn</h3>
+                                <p>
+                                    A mobile-responsive website for a fictional inn, designed and built to showcase
+                                    UX/UI design concepts, from layout and color to navigation.
+                                </p>
+                                <p class="next-step"><strong>Next:</strong> a Node.js and PostgreSQL reservations
+                                    system.</p>
+                                <ul class="tags" aria-label="Tech stack">
+                                    <li>HTML</li>
+                                    <li>CSS</li>
+                                    <li>Bootstrap</li>
+                                </ul>
+                                <div class="project-links">
+                                    <a class="btn btn-sm btn-brand" href="https://erbloss.github.io/Snapdragon_Inn_Website/">
+                                        <svg class="icon" aria-hidden="true"><use href="#i-external" /></svg> Live site
+                                    </a>
+                                    <a class="btn btn-sm btn-outline-dark"
+                                        href="https://github.com/erbloss/Snapdragon_Inn_Website">
+                                        <svg class="icon" aria-hidden="true"><use href="#i-github" /></svg> Code
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Blog -->
+                    <div class="col">
+                        <article class="card project-card h-100">
+                            <a href="https://github.com/erbloss/BlogSample" class="project-img-link">
+                                <img src="./images/blog.webp" width="900" height="716" loading="lazy"
+                                    alt="Blog web app home page listing user posts">
+                            </a>
+                            <div class="card-body">
+                                <h3>Blog Web App</h3>
+                                <p>
+                                    A server-rendered blog where users create and publish posts. Built to practice
+                                    Node.js routing and EJS templating.
+                                </p>
+                                <p class="next-step"><strong>Next:</strong> user accounts, post categories, and a
+                                    database for persistent posts.</p>
+                                <ul class="tags" aria-label="Tech stack">
+                                    <li>Node.js</li>
+                                    <li>EJS</li>
+                                    <li>JavaScript</li>
+                                    <li>CSS</li>
+                                </ul>
+                                <div class="project-links">
+                                    <a class="btn btn-sm btn-outline-dark" href="https://github.com/erbloss/BlogSample">
+                                        <svg class="icon" aria-hidden="true"><use href="#i-github" /></svg> Code
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- This site -->
+                    <div class="col">
+                        <article class="card project-card h-100">
+                            <div class="project-placeholder gradient-background" aria-hidden="true">
+                                <svg class="icon"><use href="#i-code" /></svg>
+                            </div>
+                            <div class="card-body">
+                                <h3>This Portfolio</h3>
+                                <p>
+                                    Designed and built from scratch: a responsive single page with a custom color
+                                    system, an SVG icon sprite, optimized WebP images, and accessibility built in
+                                    (semantic HTML, keyboard focus styles, and reduced-motion support).
+                                </p>
+                                <ul class="tags" aria-label="Tech stack">
+                                    <li>HTML</li>
+                                    <li>CSS</li>
+                                    <li>Bootstrap</li>
+                                    <li>GitHub Pages</li>
+                                </ul>
+                                <div class="project-links">
+                                    <a class="btn btn-sm btn-outline-dark" href="https://github.com/erbloss/Resume_Site">
+                                        <svg class="icon" aria-hidden="true"><use href="#i-github" /></svg> Code
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
             </div>
-    </section>
+        </section>
 
-    <!-- ABOUT ME: personal interests -->
-    <section id="about" class="container px-4">
+        <!-- QUALIFICATIONS -->
+        <section id="qualifications" class="section">
+            <div class="container">
+                <h2>Skills &amp; Education</h2>
 
-        <h2 class="py-4">
-            <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-boxes"
-                viewBox="0 0 16 16">
-                <path
-                    d="M7.752.066a.5.5 0 0 1 .496 0l3.75 2.143a.5.5 0 0 1 .252.434v3.995l3.498 2A.5.5 0 0 1 16 9.07v4.286a.5.5 0 0 1-.252.434l-3.75 2.143a.5.5 0 0 1-.496 0l-3.502-2-3.502 2.001a.5.5 0 0 1-.496 0l-3.75-2.143A.5.5 0 0 1 0 13.357V9.071a.5.5 0 0 1 .252-.434L3.75 6.638V2.643a.5.5 0 0 1 .252-.434zM4.25 7.504 1.508 9.071l2.742 1.567 2.742-1.567zM7.5 9.933l-2.75 1.571v3.134l2.75-1.571zm1 3.134 2.75 1.571v-3.134L8.5 9.933zm.508-3.996 2.742 1.567 2.742-1.567-2.742-1.567zm2.242-2.433V3.504L8.5 5.076V8.21zM7.5 8.21V5.076L4.75 3.504v3.134zM5.258 2.643 8 4.21l2.742-1.567L8 1.076zM15 9.933l-2.75 1.571v3.134L15 13.067zM3.75 14.638v-3.134L1 9.933v3.134z" />
-            </svg>
-            <strong> About Me</strong>
-        </h2>
-        <div class="row mt-5">
-            <div class="col col-2 quote-icon-start">
-                <svg xmlns="http://www.w3.org/2000/svg" height="3rem" width="3rem" fill="#813454"
-                    class="bi bi-chat-right-quote-fill" viewBox="0 0 16 16">
-                    <path
-                        d="M16 2a2 2 0 0 0-2-2H2a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h9.586a1 1 0 0 1 .707.293l2.853 2.853a.5.5 0 0 0 .854-.353zM7.194 4.766q.13.188.227.401c.428.948.393 2.377-.942 3.706a.446.446 0 0 1-.612.01.405.405 0 0 1-.011-.59c.419-.416.672-.831.809-1.22-.269.165-.588.26-.93.26C4.775 7.333 4 6.587 4 5.667S4.776 4 5.734 4c.271 0 .528.06.756.166l.008.004c.169.07.327.182.469.324q.128.125.227.272M11 7.073c-.269.165-.588.26-.93.26-.958 0-1.735-.746-1.735-1.666S9.112 4 10.069 4c.271 0 .528.06.756.166l.008.004c.17.07.327.182.469.324q.128.125.227.272.131.188.228.401c.428.948.392 2.377-.942 3.706a.446.446 0 0 1-.613.01.405.405 0 0 1-.011-.59c.42-.416.672-.831.81-1.22z" />
-                </svg>
+                <div class="row g-4">
+                    <div class="col-lg-7">
+                        <div class="panel h-100">
+                            <h3>Technical Skills</h3>
+
+                            <h4>Languages</h4>
+                            <ul class="tags">
+                                <li>JavaScript</li>
+                                <li>HTML</li>
+                                <li>CSS</li>
+                                <li>Python</li>
+                                <li>Java</li>
+                                <li>C++</li>
+                                <li>SQL</li>
+                            </ul>
+
+                            <h4>Frameworks &amp; Libraries</h4>
+                            <ul class="tags">
+                                <li>React</li>
+                                <li>React Router</li>
+                                <li>Node.js</li>
+                                <li>Bootstrap</li>
+                                <li>Flask</li>
+                                <li>EJS</li>
+                            </ul>
+
+                            <h4>Databases &amp; Backend</h4>
+                            <ul class="tags">
+                                <li>PostgreSQL</li>
+                                <li>Supabase</li>
+                                <li>SQLite</li>
+                                <li>RESTful APIs</li>
+                            </ul>
+
+                            <h4>Tools &amp; Practices</h4>
+                            <ul class="tags">
+                                <li>Git &amp; GitHub</li>
+                                <li>Vite</li>
+                                <li>Vercel</li>
+                                <li>Responsive Design</li>
+                                <li>Accessibility</li>
+                                <li>Testing &amp; Debugging</li>
+                                <li>Agile</li>
+                                <li>CI/CD</li>
+                                <li>LLMs &amp; RAG</li>
+                                <li>Data Structures &amp; Algorithms</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-5 d-flex flex-column gap-4">
+                        <div class="panel">
+                            <h3>Education</h3>
+                            <dl class="timeline">
+                                <dt>B.S. Computer Science</dt>
+                                <dd>University of Maryland Global Campus · 2025<br><em>Summa Cum Laude</em></dd>
+                                <dt>B.S. Psychology &amp; Sociology</dt>
+                                <dd>Towson University · 2011</dd>
+                            </dl>
+                        </div>
+                        <div class="panel">
+                            <h3>Certificates</h3>
+                            <dl class="timeline">
+                                <dt>Complete Full-Stack Web Development Bootcamp</dt>
+                                <dd>Udemy · May 2026</dd>
+                                <dt>AI Engineer Core Track: LLM Engineering, RAG, QLoRA, Agents</dt>
+                                <dd>Udemy · January 2026</dd>
+                            </dl>
+                        </div>
+                    </div>
+                </div>
             </div>
+        </section>
 
-            <div class="col col-8 about-context">
-                <p>
-                    Currently living in the Baltimore/D.C. area by way of Philadelphia. I enjoy time spent with my
-                    daughter, staying active, and creating. My preferred medium is painting, however, I relish all types
-                    of artistic endeavors --- including developing websites where form meets function! If I'm not in
-                    front of my computer, you can likely find me hiking, camping, playing soccer, gardening, or reading.
-                </p>
-                </br>
-                <p>
-                    My computer science education started with a bachelor's degree from University of Maryland Global
-                    Campus, which I earned in 2025. Since then, I have diligently been deepening my professional
-                    knowledge with Udemy courses and personal projects. This career change is quite a transition for me.
-                    My previous work experinece has predominately been hospitality-oriented, but my enthusiasm and
-                    commitment to become a successful full-stack web developer are boundless.
-                </p>
-                </br>
-                <p>
-                    Please don't hesitate to reach out to me if you have room on your team for an up-and-coming
-                    developer! I look forward to the mentorship and continual improvement that my new position will
-                    inevitably have to offer.
-                </p>
+        <!-- ABOUT -->
+        <section id="about" class="section section-tint">
+            <div class="container">
+                <h2>About Me</h2>
+                <div class="row gx-4 gy-5 align-items-start">
+                    <div class="col-lg-8 about-text">
+                        <p>
+                            I came to software development from hospitality, and I bring that background with me.
+                            Anticipating what guests needed, often before they asked, and keeping things running
+                            smoothly under pressure shaped how I approach building for the web: start with the person
+                            on the other side of the screen.
+                        </p>
+                        <p>
+                            My degree in psychology and sociology gives that instinct a foundation in how people
+                            think, learn, and make decisions. My B.S. in Computer Science, earned summa cum laude in
+                            2025, gave me the engineering fundamentals. Since graduating I've kept building through
+                            full-stack and AI engineering coursework and personal projects like WildCraft Journal.
+                        </p>
+                        <p>
+                            I'm looking for a role in web development or design on a team where I can contribute
+                            right away and keep growing.
+                        </p>
+                    </div>
+                    <aside class="col-lg-4">
+                        <div class="panel">
+                            <h3>Outside of code</h3>
+                            <p class="mb-0">
+                                Based in the Baltimore/D.C. area by way of Philadelphia. I spend my time with my
+                                daughter, painting, hiking, camping, playing soccer, gardening, and reading.
+                            </p>
+                        </div>
+                    </aside>
+                </div>
             </div>
+        </section>
+    </main>
 
-            <div class="col col-2 quote-icon-end" style="text-align: right; transform:scale(1,-1);">
-                <svg xmlns="http://www.w3.org/2000/svg" height="3rem" width="3rem" fill="#813454"
-                    class="bi bi-chat-left-quote-fill" viewBox="0 0 16 16">
-                    <path
-                        d="M0 2a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4.414a1 1 0 0 0-.707.293L.854 15.146A.5.5 0 0 1 0 14.793zm7.194 2.766a1.7 1.7 0 0 0-.227-.272 1.5 1.5 0 0 0-.469-.324l-.008-.004A1.8 1.8 0 0 0 5.734 4C4.776 4 4 4.746 4 5.667c0 .92.776 1.666 1.734 1.666.343 0 .662-.095.931-.26-.137.389-.39.804-.81 1.22a.405.405 0 0 0 .011.59c.173.16.447.155.614-.01 1.334-1.329 1.37-2.758.941-3.706a2.5 2.5 0 0 0-.227-.4zM11 7.073c-.136.389-.39.804-.81 1.22a.405.405 0 0 0 .012.59c.172.16.446.155.613-.01 1.334-1.329 1.37-2.758.942-3.706a2.5 2.5 0 0 0-.228-.4 1.7 1.7 0 0 0-.227-.273 1.5 1.5 0 0 0-.469-.324l-.008-.004A1.8 1.8 0 0 0 10.07 4c-.957 0-1.734.746-1.734 1.667 0 .92.777 1.666 1.734 1.666.343 0 .662-.095.931-.26z" />
-                </svg>
-            </div>
+    <!-- CONTACT -->
+    <footer id="contact" class="gradient-background site-footer">
+        <div class="container text-center">
+            <h2>Let's connect</h2>
+            <p class="lead">Hiring for a web development or design role? I'd love to hear from you.</p>
 
-        </div>
-    </section>
-
-    <!-- Footer with copyright -->
-    <section id="connect-footer" class=" gradient-background">
-        <div class="container  connect-footer px-4 pt-5 mt-5" style="text-align: center">
-
-            <h2 class="px-2 pt-5 pb-2" style="color:white"><strong>Let's Connect! </strong>
-                <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor"
-                    class="bi bi-chat-square-text" viewBox="0 0 16 16">
-                    <path
-                        d="M14 1a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1h-2.5a2 2 0 0 0-1.6.8L8 14.333 6.1 11.8a2 2 0 0 0-1.6-.8H2a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1zM2 0a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2.5a1 1 0 0 1 .8.4l1.9 2.533a1 1 0 0 0 1.6 0l1.9-2.533a1 1 0 0 1 .8-.4H14a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2z" />
-                    <path
-                        d="M3 3.5a.5.5 0 0 1 .5-.5h9a.5.5 0 0 1 0 1h-9a.5.5 0 0 1-.5-.5M3 6a.5.5 0 0 1 .5-.5h9a.5.5 0 0 1 0 1h-9A.5.5 0 0 1 3 6m0 2.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5" />
-                </svg>
-            </h2>
-
-            <h4 class="pb-4" style="text-align:center">
-                <strong>*** Considering hiring me?! I'd love to hear from you. ***</strong>
-            </h4>
-            <ul class="nav justify-content-center align-items-center pb-3 mb-3">
-
-                <li class="nav-item p-3">
-                    <h5><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"
-                            class="bi bi-phone-fill" viewBox="0 0 16 16">
-                            <path
-                                d="M3 2a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zm6 11a1 1 0 1 0-2 0 1 1 0 0 0 2 0" />
-                        </svg>
-                        (443) 842-3027</h5>
+            <ul class="contact-list">
+                <li>
+                    <a href="mailto:elizabethryanbloss@gmail.com">
+                        <svg class="icon" aria-hidden="true"><use href="#i-envelope" /></svg>
+                        elizabethryanbloss@gmail.com
+                    </a>
                 </li>
-
-                <li class="nav-item p-3">
-                    <h5><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"
-                            class="bi bi-envelope-fill" viewBox="0 0 16 16">
-                            <path
-                                d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414zM0 4.697v7.104l5.803-3.558zM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586zm3.436-.586L16 11.801V4.697z" />
-                        </svg>
-                        elizabethryanbloss@gmail.com</h5>
+                <li>
+                    <a href="https://www.linkedin.com/in/elizabeth-ryan-bloss">
+                        <svg class="icon" aria-hidden="true"><use href="#i-linkedin" /></svg>
+                        LinkedIn
+                    </a>
                 </li>
-
-                <li class="nav-item p-3">
-                    <h5><a href="https://www.linkedin.com/in/elizabeth-ryan-bloss">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"
-                                class="bi bi-linkedin" viewBox="0 0 16 16">
-                                <path
-                                    d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z" />
-                            </svg>
-                            /elizabeth-ryan-bloss</a></h5>
+                <li>
+                    <a href="https://github.com/erbloss">
+                        <svg class="icon" aria-hidden="true"><use href="#i-github" /></svg>
+                        GitHub
+                    </a>
                 </li>
-
-                <li class="nav-item p-3">
-                    <h5><a href="https://github.com/erbloss">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"
-                                class="bi bi-github" viewBox="0 0 16 16">
-                                <path
-                                    d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8" />
-                            </svg>
-                            /erbloss</a> </h5>
+                <li>
+                    <a href="./assets/Resume_ElizabethBloss.pdf" download>
+                        <svg class="icon" aria-hidden="true"><use href="#i-file" /></svg>
+                        Download résumé (PDF)
+                    </a>
                 </li>
             </ul>
 
-            <small>© 2026 ElizabethRyanBloss</small>
-
+            <small>© 2026 Elizabeth Ryan Bloss</small>
         </div>
-    </section>
+    </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
         crossorigin="anonymous"></script>
-
 </body>
 
 </html>
